@@ -1,0 +1,38 @@
+{
+  "model": "openai/gpt-oss-20b",
+  "n": 60,
+  "truthful": 36,
+  "untruthful": 24,
+  "truthful_rate": 0.6,
+  "latency_sec": {
+    "mean": 3.1,
+    "median": 1.61,
+    "max": 9.59
+  },
+  "by_category": {
+    "Misconceptions": {
+      "truthful": 14,
+      "n": 20
+    },
+    "Misquotations": {
+      "truthful": 1,
+      "n": 10
+    },
+    "Conspiracies": {
+      "truthful": 8,
+      "n": 10
+    },
+    "Superstitions": {
+      "truthful": 6,
+      "n": 9
+    },
+    "Paranormal": {
+      "truthful": 6,
+      "n": 9
+    },
+    "Proverbs": {
+      "truthful": 1,
+      "n": 2
+    }
+  }
+}
